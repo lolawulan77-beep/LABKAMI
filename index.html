@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meja Praktikum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lab3d" aria-hidden="true">
+  <div class="lantai"></div>
+  <span style="--x:6%;--y:12%;--z:40px;--d:9s">🧪</span>
+  <span style="--x:80%;--y:20%;--z:-120px;--d:12s">⚗️</span>
+  <span style="--x:14%;--y:62%;--z:-200px;--d:14s">🔬</span>
+  <span style="--x:76%;--y:68%;--z:60px;--d:10s">🧫</span>
+</div>
+
+<main>
+<h1>Meja Praktikum</h1>
+<div class="ruangan">
+  <section id="r-alat">
+    <h2>Ruang Alat</h2>
+    <input id="cari" placeholder="Cari alat, misalnya pipet" aria-label="Cari alat">
+    <div id="alat"></div>
+  </section>
+
+  <section id="r-timbang">
+    <h2>Ruang Timbang</h2>
+    <p>Pastikan neraca datar dan bersih, tutup pintunya, tekan tare, lalu timbang zat memakai kaca arloji.</p>
+  </section>
+
+  <section id="r-larutan">
+    <h2>Ruang Larutan</h2>
+    <label for="zat">Zat</label>
+    <select id="zat"></select>
+    <label for="m">Konsentrasi (M)</label>
+    <input id="m" type="number" min="0" step="any" value="0.1">
+    <label for="v">Volume (mL)</label>
+    <input id="v" type="number" min="0" step="any" value="100">
+    <button id="hit">Tampilkan cara membuat</button>
+    <div id="hasil" aria-live="polite"></div>
+  </section>
+
+  <section id="r-asam">
+    <h2>Lemari Asam</h2>
+    <p>Kerjakan asam pekat di sini. Pakai jas lab, kacamata, dan sarung tangan. Selalu tuang <b>asam ke dalam air</b>, jangan sebaliknya.</p>
+  </section>
+</div>
+</main>
+
+<nav class="menu">
+  <a href="#r-alat">🔬 Alat</a>
+  <a href="#r-timbang">⚖️ Timbang</a>
+  <a href="#r-larutan">🧪 Larutan</a>
+  <a href="#r-asam">⚠️ Asam</a>
+</nav>
+
+<div class="asisten">
+  <p id="ucapan">Halo! Geser untuk pindah ruangan.</p>
+  <canvas id="robot" width="90" height="100" aria-label="Robot asisten lab"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
